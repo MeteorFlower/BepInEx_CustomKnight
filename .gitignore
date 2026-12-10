@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.csproj.user
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet
+packages/
+
+# Local overrides
+Directory.Build.user.props
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
